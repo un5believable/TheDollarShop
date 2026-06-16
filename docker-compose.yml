@@ -1,0 +1,28 @@
+version: '3.8'
+
+services:
+  razorui:
+    container_name: razorui
+    build:
+      context: ./RazorUI
+      dockerfile: Dockerfile
+    ports:
+      - "8080:8080"   # HTTP
+    networks:
+      - dollarshop-net
+
+  tropicalfoxapp:
+    container_name: tropicalfoxapp
+    build:
+      context: ./TropicalFoxApp
+      dockerfile: Dockerfile
+    ports:
+      - "8081:8081"   # HTTP
+    networks:
+      - dollarshop-net
+
+networks:
+  dollarshop-net:
+    driver: bridge
+
+
