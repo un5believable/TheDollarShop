@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="RazorUI/RazorUI.csproj" />
+  <Project Path="TropicalFoxApp/TropicalFoxApp.csproj" />
+</Solution>
