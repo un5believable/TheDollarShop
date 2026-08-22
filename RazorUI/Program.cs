@@ -2,7 +2,7 @@ using System.Net.Http;
 
 var builder = WebApplication.CreateBuilder(args);
 
-// Add services to the container.
+// Add services(Razor Pages) to the container.
 builder.Services.AddRazorPages();
 
 var app = builder.Build();

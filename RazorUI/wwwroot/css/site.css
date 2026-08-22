@@ -20,3 +20,20 @@ html {
 body {
   margin-bottom: 60px;
 }
+
+.store-section,
+.store-panel {
+    margin-top: 2rem;
+    padding: 2rem;
+    border-radius: 1rem;
+}
+
+.store-section {
+    min-height: 300px;
+}
+
+.store-panel {
+    margin-bottom: 2rem;
+}
+
+

@@ -19,8 +19,14 @@ app.UseStaticFiles();
 
 app.UseRouting();
 
+// Verify identity
+//app.UseAuthentication
+
+//Verify Permissions
 app.UseAuthorization();
 
+
+//Default pages mapped by controller
 app.MapControllerRoute(
     name: "default",
     pattern: "{controller=Home}/{action=Index}/{id?}");
